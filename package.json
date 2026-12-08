@@ -1,0 +1,44 @@
+{
+  "name": "zentao-api-mcp",
+  "version": "1.1.0",
+  "description": "禅道 (ZenTao) 17.6.2 MCP Server — 覆盖产品/需求/Bug/执行/任务/项目/用户的 18 个工具，基于 MCP stdio 协议，工具集与环境参数均可配置",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "bin": {
+    "zentao-api-mcp": "dist/index.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "zentao",
+    "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
+    "bug-tracking"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^4.2.2",
+    "tsdown": "^0.23.8"
+  }
+}
