@@ -16,6 +16,12 @@
     "README.md",
     "LICENSE"
   ],
+  "repository": {
+    "url": "https://github.com/DamonZhang6/zentao-api-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/DamonZhang6/zentao-api-mcp/issues"
+  },
   "engines": {
     "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
   },
